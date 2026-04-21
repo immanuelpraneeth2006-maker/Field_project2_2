@@ -1,0 +1,58 @@
+{
+  "placeholderImages": [
+    {
+      "id": "vignan-logo",
+      "description": "Vignan University logo",
+      "imageUrl": "https://images.unsplash.com/photo-1636720706064-cfcb6a9026b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx1bml2ZXJzaXR5JTIwbG9nb3xlbnwwfHx8fDE3Njk0NTY5MzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "university logo"
+    },
+    {
+      "id": "game-chess",
+      "description": "Chess tournament in progress",
+      "imageUrl": "https://images.unsplash.com/photo-1611195974226-a6a9be9dd763?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjaGVzcyUyMGJvYXJkfGVufDB8fHx8MTc2OTU1MDc1NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chess board"
+    },
+    {
+      "id": "game-carrom",
+      "description": "Students playing carrom",
+      "imageUrl": "https://images.unsplash.com/photo-1599641499370-f4338ba82a04?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2Fycm9tJTIwYm9hcmR8ZW58MHx8fHwxNzY5NTcwNDYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "carrom board"
+    },
+    {
+      "id": "game-coding-contest",
+      "description": "A competitive programming event",
+      "imageUrl": "https://images.unsplash.com/photo-1625535069654-cfeb8f829088?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb21wdXRlciUyMGNvZGV8ZW58MHx8fHwxNzY5NDU5NTc0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "computer code"
+    },
+    {
+      "id": "event-cultural-fest",
+      "description": "Stage performance at a cultural festival",
+      "imageUrl": "https://images.unsplash.com/photo-1470229538611-16ba8c7ffbd7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtdXNpYyUyMGNvbmNlcnR8ZW58MHx8fHwxNzY5NDg1NTg1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "music concert"
+    },
+    {
+      "id": "event-tech-symposium",
+      "description": "A technical symposium with presentations",
+      "imageUrl": "https://images.unsplash.com/photo-1764874299006-bf4266427ec9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjb25mZXJlbmNlJTIwcHJlc2VudGF0aW9ufGVufDB8fHx8MTc2OTUyNDg2OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "conference presentation"
+    },
+    {
+      "id": "event-sports-day",
+      "description": "Athletes competing on sports day",
+      "imageUrl": "https://images.unsplash.com/photo-1674750104023-ffd590e41b75?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxydW5uaW5nJTIwdHJhY2t8ZW58MHx8fHwxNzY5NTI0MzEzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "running track"
+    },
+    {
+      "id": "other-workshop",
+      "description": "Students attending a workshop",
+      "imageUrl": "https://images.unsplash.com/photo-1517637633369-e4cc28755e01?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjbGFzc3Jvb20lMjB3b3Jrc2hvcHxlbnwwfHx8fDE3Njk1NzA0NjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "classroom workshop"
+    },
+    {
+      "id": "other-seminar",
+      "description": "A guest lecture or seminar",
+      "imageUrl": "https://images.unsplash.com/photo-1596522354195-e84ae3c98731?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsZWN0dXJlJTIwaGFsbHxlbnwwfHx8fDE3Njk1NzA0NjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lecture hall"
+    }
+  ]
+}
